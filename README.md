@@ -4,4 +4,5 @@ Flyout mods by 3 Cattail Way. Downloads are under Releases.
 
 ## Telemetry
 
-Madhouse Multiplayer sends your Melonloader game log to the developer while you are in a lobby with him, to help fix bugs. The Telemetry Feedback button on its settings page turns it off.
+None. Madhouse Multiplayer 0.6.21 and later do not send your game log or anything else to the developer.
+Log sharing was removed from the public build in release 1.3.
