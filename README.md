@@ -1,6 +1,6 @@
 # Madhouse Modpack
 
-Flyout mods by 3 Cattail Way. Downloads are under Releases.
+Flyout mods by MadMikePro. Downloads are under Releases.
 
 ## Telemetry
 
