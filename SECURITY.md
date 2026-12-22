@@ -6,7 +6,8 @@ Only the newest release gets security fixes. Older packs are not updated, so get
 
 | Release        | Supported          |
 | -------------- | ------------------ |
-| 1.3 (newest)   | :white_check_mark: |
+| 1.4 (newest)   | :white_check_mark: |
+| 1.3            | :x:                |
 | Older packs    | :x:                |
 
 ## What counts as a security problem
